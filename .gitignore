@@ -1,0 +1,14 @@
+.venv/
+.env
+tracker.db
+out/
+__pycache__/
+.superpowers/
+.pytest_cache/
+logs/
+keywords.discovered.txt
+
+google_client_secret*.json
+
+preview/
+.DS_Store

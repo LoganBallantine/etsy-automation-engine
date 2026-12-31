@@ -1,0 +1,10 @@
+.ul-intel-panel{position:fixed;right:16px;bottom:16px;z-index:2147483647;width:300px;max-height:70vh;overflow:auto;
+  background:#fffdf8;color:#222;border:1px solid #e3ddd0;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.18);
+  font:13px/1.4 system-ui,-apple-system,sans-serif;padding:12px 14px}
+.ul-intel-panel h3{margin:0 0 6px;font-size:13px;font-weight:600;color:#c2410c}
+.ul-intel-panel table{width:100%;border-collapse:collapse}
+.ul-intel-panel td{padding:2px 0;vertical-align:top}.ul-intel-panel td:last-child{text-align:right;font-weight:600}
+.ul-intel-panel .ul-note{color:#777;font-size:11px;margin-top:6px}
+.ul-intel-panel .ul-x{position:absolute;top:6px;right:10px;cursor:pointer;border:0;background:none;font-size:16px;color:#999}
+.ul-intel-badge{display:inline-block;margin:4px 0;padding:2px 6px;border-radius:6px;background:#c2410c;color:#fff;
+  font:600 11px/1.4 system-ui,sans-serif}

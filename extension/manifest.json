@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "UntitledLedger Intel",
+  "version": "0.1.0",
+  "description": "EverBee-style estimates on Etsy pages, served by a local intel engine.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.etsy.com/*", "http://127.0.0.1:8765/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["https://www.etsy.com/*"],
+    "js": ["lib.js", "content.js"],
+    "css": ["panel.css"],
+    "run_at": "document_idle"
+  }],
+  "options_page": "options.html"
+}
