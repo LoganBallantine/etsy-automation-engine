@@ -32,6 +32,8 @@ flowchart LR
 
 ## Running the tests
 
+The full private version has 1,195 automated tests. This public copy includes 288 of them, and 18 of those are skipped because they need private files.
+
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -e . pytest
 .venv/bin/python -m pytest
